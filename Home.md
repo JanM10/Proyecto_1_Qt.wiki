@@ -1,6 +1,15 @@
-## Proyecto C!
-### Descripción del problema
+# Proyecto C!
+## Descripción del problema
 
 Se requiere implementar el editor del pseudolenguaje C!, que tiene una sintaxis derivada del lenguaje C. Se crea un editor de texto de este lenguaje en C++, usando una interfaz con la librería de Qt. En este editor de texto se podrán agregar variables de diferente naturaleza, como enteros, strings, doubles, etc. Al correr el programa, se revisará si las líneas de código implementadas están siendo usadas correctamente y, además de mostrar funciones de print si así se requieren, también se ve en tiempo real, el estado del RAM conforme cada línea de C!. La ejecución se hace de manera detenida, al estilo de depuración, de manera que se pueda leer cada línea de código correctamente. En caso de que el IDE detecte un error de sintaxis o semántico, la ejecución del programa se detiene y se muestra el error en STdout. El usuario podrá detener la ejecución o avanzar línea por línea.
+
+## Funcionamiento del programa
+Al iniciar el programa, se abre el IDE de C!, donde se puede escribir como cualquier IDE, con sus funciones y variables específicas. Al tener un código que pueda compilar, el programa revisa cada línea por si existe algún error de sintaxis, en cuyo caso mostrará en la pantalla de STdout. Si no existe ningún error, el programa se compila y hace las funciones establecidas por el usuario.
+### Variables y datos
+En C! existen diferentes datos editables, derivados del lenguaje C, que tienen espacio específico dentro de la RAM utilizable, los cuales incluyen los siguientes:
+* **int:** Ocupa 4 bytes en la memoria.
+* **int:** Ocupa 4 bytes en la memoria.
+* **int:** Ocupa 4 bytes en la memoria.
+* **int:** Ocupa 4 bytes en la memoria.
 
 ### Diagrama de Clases
