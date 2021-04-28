@@ -1,1 +1,1 @@
-a
+Al guardar los datos obtenidos en el .json, después de mandar más y más datos al mismo archivo, la aplicación crasheaba, mostrando un error del archivo .json.
