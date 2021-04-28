@@ -5,11 +5,16 @@ Se requiere implementar el editor del pseudolenguaje C!, que tiene una sintaxis 
 
 ## Funcionamiento del programa
 Al iniciar el programa, se abre el IDE de C!, donde se puede escribir como cualquier IDE, con sus funciones y variables específicas. Al tener un código que pueda compilar, el programa revisa cada línea por si existe algún error de sintaxis, en cuyo caso mostrará en la pantalla de STdout. Si no existe ningún error, el programa se compila y hace las funciones establecidas por el usuario.
+### RAM Live View
+Esta parte del programa se encuentra a la derecha de la caja de texto usada para ingresar los datos que se requieran para el programa en el IDE de C!. En este muestra cuánta RAM se está consumiendo por el programa y cuáles son las direcciones de memoria de cada línea que C! ejecute correctamente. Muestra en tiempo real, ya que se le está llamando constantemente para que muestre los datos, sus direcciones, cuántos de estos datos hay en el programa, etc.
+
 ### Variables y datos
 En C! existen diferentes datos editables, derivados del lenguaje C, que tienen espacio específico dentro de la RAM utilizable, los cuales incluyen los siguientes:
 * **int:** Ocupa 4 bytes en la memoria.
-* **int:** Ocupa 4 bytes en la memoria.
-* **int:** Ocupa 4 bytes en la memoria.
-* **int:** Ocupa 4 bytes en la memoria.
+* **long:** Ocupa 8 bytes en la memoria.
+* **char:** Ocupa 1 byte en la memoria.
+* **float:** Ocupa 4 bytes en la memoria.
+* **double:** Ocupa 8 bytes en la memoria.
+
 
 ### Diagrama de Clases
