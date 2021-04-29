@@ -18,3 +18,4 @@ En C! existen diferentes datos editables, derivados del lenguaje C, que tienen e
 
 
 ### Diagrama de Clases
+![](https://github.com/JanM10/Proyecto_1_Qt/blob/main/Diagrama%20de%20clases%20-%20Proyecto%20C!.png)
