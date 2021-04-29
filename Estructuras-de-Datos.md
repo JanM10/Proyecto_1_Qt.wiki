@@ -5,16 +5,15 @@ El json es un array compuesto por sub-arrays o sublistas, las cuales se utilizar
 * **Nombre de la variable:** Almacena el nombre que se le asignó al dato por el usuario.
 * **Valor de la variable:** Almacena el valor del dato (número si se trata de un int, float o double; o una letra o conjunto de letras si se trata de un string).
 
-mserver::mserver(QWidget *parent)
-    : QMainWindow(parent)
-    , ui(new Ui::mserver)
-{
-    ui->setupUi(this);
-    mSocket = new QLocalSocket(this);
+        mserver::mserver(QWidget *parent): QMainWindow(parent), ui(new Ui::mserver)
+         {
+        ui->setupUi(this);
+        mSocket = new QLocalSocket(this);
 
-    connect(mSocket, &QLocalSocket::readyRead, [&](){
-        QTextStream T(mSocket);
-        ui->listWidget->clear();
+         connect(mSocket, &QLocalSocket::readyRead, [&](){
+         QTextStream T(mSocket);
+         ui->listWidget->clear();
+
         string entradaJSON = T.readAll().toStdString();
         json newJson = json::parse(entradaJSON);
         for(int i = 0; i<newJson["Nombre de la variable"].size(); i++){
@@ -29,6 +28,6 @@ mserver::mserver(QWidget *parent)
         }
         ui->listWidget->addItem();
         cout << entradaJSON << endl;
-    });
-    mSocket->connectToServer("MiServidorLocal");
-}
+           });
+           mSocket->connectToServer("MiServidorLocal");
+        }
