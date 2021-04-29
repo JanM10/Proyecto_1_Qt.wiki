@@ -9,7 +9,6 @@ Regex es una librería compuesta por algoritmos de búsqueda. Regex ayuda a busc
     string textoCortado = "";
     smatch results;
     regex soloLetras("[a-zA-Z]+");
-    regex prueba("^([a-zA-Z]+)(?=.)([+-]?([0-9]*)(\\.([0-9]+))?)$");
     regex igualDespues("^\\w+( +\\w+)*$");
     sregex_iterator lastmatch;
 
